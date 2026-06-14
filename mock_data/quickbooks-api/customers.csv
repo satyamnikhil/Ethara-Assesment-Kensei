@@ -1,0 +1,11 @@
+Id,DisplayName,GivenName,FamilyName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,Job,Notes
+1,TechShield Media,,,TechShield Media LLC,sponsorships@techshieldmedia.com,(202) 555-0410,1100 Wilson Blvd,Arlington,VA,22209,0.00,true,false,Blog sponsor - quarterly slot
+2,Sentinel Labs Group,,,Sentinel Labs Group Inc,billing@sentinellabs.io,(646) 555-0188,350 5th Ave,New York,NY,10118,500.00,true,false,Newsletter sponsor - invoice open
+3,Long Branch Community Center,,,Long Branch Community Center,programs@longbranchcc.org,(301) 555-0320,8700 Piney Branch Rd,Silver Spring,MD,20901,0.00,true,false,Workshop host - half day
+4,Wheaton Library System,,,Montgomery County Public Libraries,events@wheatonlibrary.org,(240) 555-0277,11701 Georgia Ave,Wheaton,MD,20902,0.00,true,false,Workshop host - school session
+5,Bowie Community Church,,,Bowie Community Church,office@bowiecommunity.org,(301) 555-0455,2614 Kenhill Dr,Bowie,MD,20716,0.00,true,false,Workshop host - spring session
+6,Capital Cyber Forum,,,Capital Cyber Forum,info@capitalcyberforum.org,(202) 555-0501,801 Mount Vernon Pl NW,Washington,DC,20001,0.00,true,false,Security talk honorarium
+7,Takoma Park Rec Dept,,,City of Takoma Park,rec@takomaparkmd.gov,(301) 555-0613,7500 Maple Ave,Takoma Park,MD,20912,0.00,true,false,Workshop host
+8,DevSecOps Weekly,,,DevSecOps Weekly Media,ads@devsecopsweekly.com,(415) 555-0744,555 Market St,San Francisco,CA,94105,0.00,true,false,Blog and newsletter sponsor
+9,Greenbelt STEM Center,,,Greenbelt STEM Center,hello@greenbeltstem.org,(301) 555-0822,15 Crescent Rd,Greenbelt,MD,20770,650.00,true,false,Workshop host - fall booking
+10,ThreatLoop Media,,,ThreatLoop Media,partners@threatloop.io,(512) 555-0930,600 Congress Ave,Austin,TX,78701,0.00,true,false,Newsletter sponsor

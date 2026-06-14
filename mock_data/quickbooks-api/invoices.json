@@ -1,0 +1,812 @@
+[
+  {
+    "Id": "2000",
+    "DocNumber": "2000",
+    "TxnDate": "2026-06-21",
+    "DueDate": "2026-07-21",
+    "CustomerRef": {
+      "value": "5",
+      "name": "Bowie Community Church"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 300.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Half Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "3",
+            "name": "Sensory Workshop - Half Day"
+          },
+          "UnitPrice": 300.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 300.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 300.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "office@bowiecommunity.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-06-21T09:00:00-04:00",
+      "LastUpdatedTime": "2026-06-21T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2001",
+    "DocNumber": "2001",
+    "TxnDate": "2026-07-18",
+    "DueDate": "2026-08-17",
+    "CustomerRef": {
+      "value": "1",
+      "name": "TechShield Media"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 750.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Blog Sponsorship - Quarterly Slot",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1",
+            "name": "Blog Sponsorship - Quarterly Slot"
+          },
+          "UnitPrice": 750.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 750.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 750.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "sponsorships@techshieldmedia.com"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-07-18T09:00:00-04:00",
+      "LastUpdatedTime": "2026-07-18T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2002",
+    "DocNumber": "2002",
+    "TxnDate": "2026-08-09",
+    "DueDate": "2026-09-08",
+    "CustomerRef": {
+      "value": "3",
+      "name": "Long Branch Community Center"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 400.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Half Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "3",
+            "name": "Sensory Workshop - Half Day"
+          },
+          "UnitPrice": 400.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 400.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 400.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "programs@longbranchcc.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-08-09T09:00:00-04:00",
+      "LastUpdatedTime": "2026-08-09T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2003",
+    "DocNumber": "2003",
+    "TxnDate": "2026-09-13",
+    "DueDate": "2026-10-13",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Wheaton Library System"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 350.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - School Session",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "5",
+            "name": "Sensory Workshop - School Session"
+          },
+          "UnitPrice": 350.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 350.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 350.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "events@wheatonlibrary.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-09-13T09:00:00-04:00",
+      "LastUpdatedTime": "2026-09-13T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2004",
+    "DocNumber": "2004",
+    "TxnDate": "2026-09-27",
+    "DueDate": "2026-10-27",
+    "CustomerRef": {
+      "value": "2",
+      "name": "Sentinel Labs Group"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 500.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Newsletter Sponsored Issue",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "2",
+            "name": "Newsletter Sponsored Issue"
+          },
+          "UnitPrice": 500.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 500.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 500.0,
+    "Balance": 500.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "billing@sentinellabs.io"
+    },
+    "Status": "Open",
+    "MetaData": {
+      "CreateTime": "2026-09-27T09:00:00-04:00",
+      "LastUpdatedTime": "2026-09-27T09:00:00-04:00"
+    },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "2005",
+    "DocNumber": "2005",
+    "TxnDate": "2026-02-14",
+    "DueDate": "2026-03-16",
+    "CustomerRef": {
+      "value": "8",
+      "name": "DevSecOps Weekly"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 600.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Blog Sponsorship - Quarterly Slot",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1",
+            "name": "Blog Sponsorship - Quarterly Slot"
+          },
+          "UnitPrice": 600.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 600.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 600.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "ads@devsecopsweekly.com"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-02-14T09:00:00-04:00",
+      "LastUpdatedTime": "2026-02-14T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2006",
+    "DocNumber": "2006",
+    "TxnDate": "2026-03-05",
+    "DueDate": "2026-04-04",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Capital Cyber Forum"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 275.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Security Talk Honorarium",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "6",
+            "name": "Security Talk Honorarium"
+          },
+          "UnitPrice": 275.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 275.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 275.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "info@capitalcyberforum.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-03-05T09:00:00-04:00",
+      "LastUpdatedTime": "2026-03-05T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2007",
+    "DocNumber": "2007",
+    "TxnDate": "2025-11-08",
+    "DueDate": "2025-12-08",
+    "CustomerRef": {
+      "value": "7",
+      "name": "Takoma Park Rec Dept"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 650.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Full Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "4",
+            "name": "Sensory Workshop - Full Day"
+          },
+          "UnitPrice": 650.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 650.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 650.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "rec@takomaparkmd.gov"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2025-11-08T09:00:00-04:00",
+      "LastUpdatedTime": "2025-11-08T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2008",
+    "DocNumber": "2008",
+    "TxnDate": "2025-10-15",
+    "DueDate": "2025-11-14",
+    "CustomerRef": {
+      "value": "10",
+      "name": "ThreatLoop Media"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 525.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Newsletter Sponsored Issue",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "2",
+            "name": "Newsletter Sponsored Issue"
+          },
+          "UnitPrice": 525.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 525.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 525.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "partners@threatloop.io"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2025-10-15T09:00:00-04:00",
+      "LastUpdatedTime": "2025-10-15T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2009",
+    "DocNumber": "2009",
+    "TxnDate": "2026-05-09",
+    "DueDate": "2026-06-08",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Greenbelt STEM Center"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 425.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Half Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "3",
+            "name": "Sensory Workshop - Half Day"
+          },
+          "UnitPrice": 425.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 425.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 425.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "hello@greenbeltstem.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-05-09T09:00:00-04:00",
+      "LastUpdatedTime": "2026-05-09T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2010",
+    "DocNumber": "2010",
+    "TxnDate": "2025-08-20",
+    "DueDate": "2025-09-19",
+    "CustomerRef": {
+      "value": "8",
+      "name": "DevSecOps Weekly"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 600.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Blog Sponsorship - Quarterly Slot",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1",
+            "name": "Blog Sponsorship - Quarterly Slot"
+          },
+          "UnitPrice": 600.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 600.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 600.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "ads@devsecopsweekly.com"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2025-08-20T09:00:00-04:00",
+      "LastUpdatedTime": "2025-08-20T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2011",
+    "DocNumber": "2011",
+    "TxnDate": "2026-10-24",
+    "DueDate": "2026-11-23",
+    "CustomerRef": {
+      "value": "9",
+      "name": "Greenbelt STEM Center"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 650.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Full Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "4",
+            "name": "Sensory Workshop - Full Day"
+          },
+          "UnitPrice": 650.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 650.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 650.0,
+    "Balance": 650.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "hello@greenbeltstem.org"
+    },
+    "Status": "Open",
+    "MetaData": {
+      "CreateTime": "2026-10-24T09:00:00-04:00",
+      "LastUpdatedTime": "2026-10-24T09:00:00-04:00"
+    },
+    "SyncToken": "0"
+  },
+  {
+    "Id": "2012",
+    "DocNumber": "2012",
+    "TxnDate": "2025-05-30",
+    "DueDate": "2025-06-29",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Capital Cyber Forum"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 275.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Security Talk Honorarium",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "6",
+            "name": "Security Talk Honorarium"
+          },
+          "UnitPrice": 275.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 275.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 275.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "info@capitalcyberforum.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2025-05-30T09:00:00-04:00",
+      "LastUpdatedTime": "2025-05-30T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2013",
+    "DocNumber": "2013",
+    "TxnDate": "2026-01-22",
+    "DueDate": "2026-02-21",
+    "CustomerRef": {
+      "value": "4",
+      "name": "Wheaton Library System"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 825.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Full Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "4",
+            "name": "Sensory Workshop - Full Day"
+          },
+          "UnitPrice": 825.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 825.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 825.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "events@wheatonlibrary.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-01-22T09:00:00-04:00",
+      "LastUpdatedTime": "2026-01-22T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2014",
+    "DocNumber": "2014",
+    "TxnDate": "2026-03-18",
+    "DueDate": "2026-04-17",
+    "CustomerRef": {
+      "value": "10",
+      "name": "ThreatLoop Media"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 525.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Newsletter Sponsored Issue",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "2",
+            "name": "Newsletter Sponsored Issue"
+          },
+          "UnitPrice": 525.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 525.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 525.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "partners@threatloop.io"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-03-18T09:00:00-04:00",
+      "LastUpdatedTime": "2026-03-18T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2015",
+    "DocNumber": "2015",
+    "TxnDate": "2026-02-28",
+    "DueDate": "2026-03-30",
+    "CustomerRef": {
+      "value": "8",
+      "name": "DevSecOps Weekly"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 525.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Newsletter Sponsored Issue",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "2",
+            "name": "Newsletter Sponsored Issue"
+          },
+          "UnitPrice": 525.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 525.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 525.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "ads@devsecopsweekly.com"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-02-28T09:00:00-04:00",
+      "LastUpdatedTime": "2026-02-28T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2016",
+    "DocNumber": "2016",
+    "TxnDate": "2025-09-12",
+    "DueDate": "2025-10-12",
+    "CustomerRef": {
+      "value": "7",
+      "name": "Takoma Park Rec Dept"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 425.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Sensory Workshop - Half Day",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "3",
+            "name": "Sensory Workshop - Half Day"
+          },
+          "UnitPrice": 425.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 425.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 425.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "rec@takomaparkmd.gov"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2025-09-12T09:00:00-04:00",
+      "LastUpdatedTime": "2025-09-12T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  },
+  {
+    "Id": "2017",
+    "DocNumber": "2017",
+    "TxnDate": "2026-03-22",
+    "DueDate": "2026-04-21",
+    "CustomerRef": {
+      "value": "6",
+      "name": "Capital Cyber Forum"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 275.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Security Talk Honorarium",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "6",
+            "name": "Security Talk Honorarium"
+          },
+          "UnitPrice": 275.0,
+          "Qty": 1
+        }
+      },
+      {
+        "Amount": 275.0,
+        "DetailType": "SubTotalLineDetail",
+        "SubTotalLineDetail": {}
+      }
+    ],
+    "TotalAmt": 275.0,
+    "Balance": 0.0,
+    "PrintStatus": "Printed",
+    "EmailStatus": "Sent",
+    "BillEmail": {
+      "Address": "info@capitalcyberforum.org"
+    },
+    "Status": "Paid",
+    "MetaData": {
+      "CreateTime": "2026-03-22T09:00:00-04:00",
+      "LastUpdatedTime": "2026-03-22T09:00:00-04:00"
+    },
+    "SyncToken": "1"
+  }
+]

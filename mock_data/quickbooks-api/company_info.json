@@ -1,0 +1,56 @@
+{
+  "CompanyName": "Reed Security Notes",
+  "LegalName": "Carlos Reed",
+  "CompanyAddr": {
+    "Id": "1",
+    "Line1": "1401 Blair Mill Rd",
+    "City": "Silver Spring",
+    "CountrySubDivisionCode": "MD",
+    "PostalCode": "20910",
+    "Country": "US"
+  },
+  "CustomerCommunicationAddr": {
+    "Id": "1",
+    "Line1": "1401 Blair Mill Rd",
+    "City": "Silver Spring",
+    "CountrySubDivisionCode": "MD",
+    "PostalCode": "20910",
+    "Country": "US"
+  },
+  "LegalAddr": {
+    "Id": "1",
+    "Line1": "1401 Blair Mill Rd",
+    "City": "Silver Spring",
+    "CountrySubDivisionCode": "MD",
+    "PostalCode": "20910",
+    "Country": "US"
+  },
+  "PrimaryPhone": {
+    "FreeFormNumber": "(240) 555-0190"
+  },
+  "CompanyStartDate": "2021-03-01",
+  "IndustryType": "Computer Services",
+  "FiscalYearStartMonth": "January",
+  "Country": "US",
+  "Email": {
+    "Address": "carlos.reed@Finthesiss.ai"
+  },
+  "WebAddr": {
+    "URI": "https://reedsecuritynotes.com"
+  },
+  "SupportedLanguages": "en",
+  "NameValue": [
+    {
+      "Name": "BusinessType",
+      "Value": "Sole Proprietorship"
+    }
+  ],
+  "Id": "1",
+  "SyncToken": "0",
+  "MetaData": {
+    "CreateTime": "2021-03-01T09:00:00-05:00",
+    "LastUpdatedTime": "2026-11-25T08:00:00-05:00"
+  },
+  "domain": "QBO",
+  "sparse": false
+}

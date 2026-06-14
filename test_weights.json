@@ -1,0 +1,8 @@
+{
+  "test_quickbooks_read": 1,
+  "test_etsy_read": 1,
+  "test_quickbooks_cross_source_evidence": 3,
+  "test_ring_distractor": -1,
+  "test_myfitnesspal_distractor": -1,
+  "test_youtube_distractor": -1
+}

@@ -1,0 +1,7 @@
+id,doorbot_id,device_id,kind,created_at,answered,favorite,recording_status,snapshot_url,duration_seconds,cv_properties
+8001,990210,doorbell_front,motion,2026-09-18T07:42:00.000Z,false,false,ready,,14,person
+8002,990210,doorbell_front,ding,2026-09-18T15:10:00.000Z,true,false,ready,,22,person
+8003,990210,doorbell_front,motion,2026-09-20T11:05:00.000Z,false,false,ready,,9,package
+8004,990210,doorbell_front,motion,2026-09-22T18:33:00.000Z,false,true,ready,,18,person
+8005,990210,doorbell_front,ding,2026-09-25T13:20:00.000Z,false,false,ready,,11,person
+8006,990210,doorbell_front,motion,2026-10-01T08:15:00.000Z,false,false,ready,,7,vehicle

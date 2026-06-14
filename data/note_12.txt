@@ -1,0 +1,3 @@
+Reed Security Notes editorial - Q4
+Dec 31 post: Splunk dashboards for detection engineering
+Backlog: eBPF for blue teams; KQL vs SPL; home-lab SOC

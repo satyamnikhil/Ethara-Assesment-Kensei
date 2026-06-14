@@ -1,0 +1,4 @@
+CISSP CPE log
+Group A so far: 32 / 40 for the cycle
+Need 8 more before year-end (BSidesNoVA gave 6)
+OSCP target Q3 2027 after leave

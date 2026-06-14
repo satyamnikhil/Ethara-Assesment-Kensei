@@ -1,0 +1,6 @@
+entry_id,date,meal,food_id,food_name,brand,serving_size,serving_unit,servings,calories,total_fat_g,saturated_fat_g,cholesterol_mg,sodium_mg,total_carbs_g,dietary_fiber_g,sugars_g,protein_g
+1,2026-09-19,Dinner,201,Smoked Brisket,,6,oz,1,420,32,13,145,960,0,0,0,34
+2,2026-09-19,Dinner,202,Baked Mac and Cheese,,1,cup,1,410,22,13,55,720,36,1,4,16
+3,2026-09-19,Dinner,203,Collard Greens with Turkey Neck,,1,cup,1,120,6,2,20,480,9,4,2,8
+4,2026-09-20,Breakfast,204,Cold Brew Coffee,,12,oz,1,5,0,0,0,10,0,0,0,0
+5,2026-09-20,Lunch,205,Shrimp Gumbo,,1.5,cup,1,330,14,3,165,890,28,3,4,24

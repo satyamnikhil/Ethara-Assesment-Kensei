@@ -1,0 +1,3 @@
+RSN draft excerpt
+'Detection engineering is mostly gardening: you plant a rule,
+then you weed false positives until the signal is clean.' (Q4 intro)

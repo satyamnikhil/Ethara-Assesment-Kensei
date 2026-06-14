@@ -1,0 +1,4 @@
+Splunk dashboard notes
+- index=wineventlog EventCode=4625 by src_ip (brute force)
+- detection: >8 fails / 5 min -> notable
+- tune out service accounts svc-*

@@ -1,0 +1,3 @@
+pfSense alert 2026-09-21 02:14 ET
+WAN latency spike to 180ms for 6 min, recovered
+Datadog monitor home-lab-uplink OK now. No action.

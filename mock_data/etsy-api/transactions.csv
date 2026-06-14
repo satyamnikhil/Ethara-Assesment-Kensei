@@ -1,0 +1,6 @@
+transaction_id,receipt_id,listing_id,shop_id,buyer_user_id,title,quantity,price,shipping_cost,is_digital,variations,created_timestamp
+9501,9101,7001,41882290,88204,Forest Animals Nursery Wall Decals - Removable,1,60.00,6.00,false,,2026-09-05T19:40:00
+9502,9102,7002,41882290,88204,Hand-Sewn Fabric Crib Mobile - Woodland,1,38.00,4.00,false,,2026-08-20T20:15:00
+9503,9103,7003,41882290,88204,Knit Baby Booties - Sage Green,1,20.00,4.00,false,,2026-07-30T18:05:00
+9504,9104,7004,41882290,88204,Personalized Wooden Name Sign - EJ,1,31.00,4.00,false,,2026-06-12T21:00:00
+9505,9105,7005,41882290,88204,Organic Cotton Swaddle Set,1,26.00,3.00,false,,2026-10-02T17:30:00

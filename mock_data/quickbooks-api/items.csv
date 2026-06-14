@@ -1,0 +1,7 @@
+Id,Name,Description,Type,UnitPrice,IncomeAccountRef_value,IncomeAccountRef_name,Active,Taxable
+1,Blog Sponsorship - Quarterly Slot,Reed Security Notes quarterly sponsored slot,Service,750.00,2,Sponsorship Income,true,false
+2,Newsletter Sponsored Issue,Reed Security Notes newsletter sponsored issue,Service,500.00,2,Sponsorship Income,true,false
+3,Sensory Workshop - Half Day,Half-day sensory workshop facilitation,Service,400.00,3,Workshop Honoraria,true,false
+4,Sensory Workshop - Full Day,Full-day sensory workshop facilitation,Service,650.00,3,Workshop Honoraria,true,false
+5,Sensory Workshop - School Session,In-school sensory session,Service,350.00,3,Workshop Honoraria,true,false
+6,Security Talk Honorarium,Guest security talk or mentorship session,Service,275.00,2,Sponsorship Income,true,false

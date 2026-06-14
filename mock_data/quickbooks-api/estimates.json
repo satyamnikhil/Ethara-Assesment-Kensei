@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "7001",
+    "DocNumber": "EST-2026-001",
+    "TxnDate": "2026-10-15",
+    "ExpirationDate": "2026-11-15",
+    "CustomerRef": {
+      "value": "8",
+      "name": "DevSecOps Weekly"
+    },
+    "Line": [
+      {
+        "Id": "1",
+        "LineNum": 1,
+        "Amount": 600.0,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Q4 blog sponsorship slot (proposed)",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "value": "1",
+            "name": "Blog Sponsorship - Quarterly Slot"
+          },
+          "UnitPrice": 600.0,
+          "Qty": 1
+        }
+      }
+    ],
+    "TotalAmt": 600.0,
+    "TxnStatus": "Pending",
+    "AcceptedDate": "",
+    "LinkedTxn": [],
+    "MetaData": {
+      "CreateTime": "2026-10-15T09:00:00-04:00",
+      "LastUpdatedTime": "2026-10-15T09:00:00-04:00"
+    },
+    "SyncToken": "0"
+  }
+]

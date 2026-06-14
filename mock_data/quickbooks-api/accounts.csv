@@ -1,0 +1,7 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+1,Self-Employment Income,Income,ServiceFeeIncome,0.00,true,Revenue,Combined self-employment income
+2,Sponsorship Income,Income,ServiceFeeIncome,0.00,true,Revenue,Reed Security Notes blog and newsletter sponsorships
+3,Workshop Honoraria,Income,ServiceFeeIncome,0.00,true,Revenue,Emma sensory workshop facilitation honoraria
+4,Business Checking,Bank,Checking,0.00,true,Asset,Self-employment checking account
+5,Software and Hosting,Expense,OtherMiscellaneousServiceCost,0.00,true,Expense,Blog hosting and software subscriptions
+6,Professional Development,Expense,OtherMiscellaneousServiceCost,0.00,true,Expense,Conferences and certifications
